@@ -37,3 +37,5 @@ obj-$(CONFIG_SND_SOC_INT_CODEC) += snd-soc-int-codec.o
 # for SDM660 sound card driver
 snd-soc-ext-codec-objs := sdm660-external.o sdm660-ext-dai-links.o
 obj-$(CONFIG_SND_SOC_EXT_CODEC) += snd-soc-ext-codec.o
+
+ccflags-y += -I$(src)
